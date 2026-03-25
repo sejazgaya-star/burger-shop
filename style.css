@@ -1,0 +1,269 @@
+body{
+    background-color: antiquewhite;
+    
+}
+nav{
+    margin-top: 0px;
+    position:fixed;
+    font-size: medium;
+    border: 1px ;
+    border-color: white;
+    border-radius: 10px;
+    background-color:white ;
+    width: 100%;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+*{
+    padding: 0px;
+    margin: 0%;
+}
+#f:hover{
+    color: rgb(212, 75, 25) ;
+}
+#h:hover{
+    color: rgb(212, 75, 25) ;
+}
+#g:hover{
+    color: rgb(212, 75, 25) ;
+}
+#e:hover{
+    color: rgb(212, 75, 25) ;
+}
+.logo {
+font-family: "Momo Signature" , sans-serif;
+color:red;
+font-size: 1.8rem ;
+font-weight: 700 ;
+letter-spacing: 1px;
+}
+.box1{
+    position: sticky;
+}  
+.navbar ul{
+    list-style-type: none;
+    display: flex;
+    gap: 35px;
+    text-align: center;
+    font-family: "Trochut", sans-serif;
+    font-size: 26px;
+   
+}
+
+.navbar li{
+display: inline;
+white-space: initial;
+}
+button{
+    border: 15px;
+    padding: 15px;
+    position: relative;
+    width: 130px;
+    border-radius: 15px;
+    color: whitesmoke;
+    font-size: medium;
+    background-color: rgb(212, 75, 25);
+    font-family: "Rowdies" , sans-serif;
+    display: inline;
+   
+}
+#btn:hover{
+    background-color: #b1420a;
+}
+#p1{
+    list-style-type: none;
+   padding-top: 160px;
+    padding-left: 60px;
+    font-weight: 5000px;
+    font-size: 50px;
+    font-family: "Changa One";
+    align-content: center;
+}
+#p2{
+    list-style-type: none;
+    padding-left: 60px;
+    font-weight: 5000px;
+    font-size: 50px;
+    font-family: "Changa One";
+    align-content: center;
+}
+.b{
+font-size:25px;
+padding-left: 50px;
+padding-top: 5px;
+}
+#boxx{
+    height: 700px;
+}
+#img1{
+    box-shadow: -5px 5px 5px  rgb(181, 115, 91) ;
+    border-radius: 50%;
+    float: right;
+    margin-right:30px ;
+    animation: floatUpDown 3s ease-in-out infinite;
+    max-width: 100%;
+    height: auto;
+}
+@keyframes floatUpDown {
+    0%   { transform: translateY(0); }
+    50%  { transform: translateY(-20px); } 
+}
+@media (max-width: 600px) {
+    .navbar ul {
+        flex-direction: column;
+        gap: 10px;
+        font-size: 18px;
+    }
+
+    nav {
+        height: auto;
+        padding: 10px;
+        flex-direction: column;
+    }
+
+    #p1, #p2 {
+        font-size: 30px;
+        padding-left: 20px;
+    }
+}
+#btn1{
+    margin-top: 50px;
+    margin-left: 50px;
+    width: 240px;
+}
+#btn1:hover{box-shadow: -5px 5px 5px  rgb(181, 115, 91) ; }
+#btn2{
+    color:  rgb(212, 75, 25);
+    background-color: white;
+    border: solid   rgb(212, 75, 25) 1px;
+}
+#btn2:hover{
+    color: white;
+    background-color: rgb(212, 75, 25) ;
+}
+
+#wiw{
+    font-family: "Rowdies";
+    padding-top: 30px;
+    padding-bottom: 20px;
+    height: 100px;
+    border-radius:20px;
+    border: 2px solid white;
+    background-color: white;
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+   justify-content: space-evenly ;
+}
+#l{
+    border-radius: 50%;
+}
+#l:hover{
+    padding-top: 100px;
+    border: 2px rgb(239, 65, 7);
+}
+#t{
+    text-align: center;
+    font-size: 35px;
+    font-family: "Momo Signature";
+    margin-top: 25px;
+}
+.container{
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    font-size: 25px;
+    font-family:"Trochut" ;
+}
+.j{
+   padding: 15px;
+   font-size: 25px;
+   font-family:"Trochut" ;
+   list-style-type: none; 
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+}
+.item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.item{
+background: #f5f5f5;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.item:hover{
+    box-shadow: -5px 5px 5px  rgb(111, 104, 101) ;
+}
+.item:nth-child(1){
+    grid-column: span 2;; /* takes 2 columns */
+}
+#btntn{
+    width: 100px;
+    padding: 10px;
+}
+#btntn:hover{
+background-color: #b1420a;
+}
+#p{
+    margin-top: 100px;
+    padding-bottom: 50px;
+    background-color: white;
+    text-align: center;
+    padding-top: 25px;
+    font-size: 35px;
+    font-family: "Rowdies" , sans-serif;
+}
+.container2{
+    background-color: white;     
+    display: grid;
+    align-content: center;
+    grid-template-columns: repeat(2, 300px);
+    justify-content: center;
+    gap: 20px; 
+}
+.item2adresse {
+    grid-column: span 2;
+}
+.item2{
+    width: 100%;
+    margin-bottom: 20px;
+    text-align: center;
+    font-family: "Changa One";
+    font-size: 17px;
+    padding: 20px;
+    border-radius: 20px;
+}
+.item2:hover{
+    border : 3px  solid;
+    border-color:rgb(212, 11, 11);
+}
+#b4{
+    text-align: center;
+    font-size: 17px;
+}
+#b4:hover{box-shadow: -5px 5px 5px  rgb(181, 115, 91) ;}
+#ctct{
+    font-family: "Trochut" , sans-serif;
+    color: rgb(241, 215, 46);
+    font-size: 25px;
+    display: flex;
+    list-style-type: none;
+}
+.woo{
+    font-size: 25px;
+    font-family:"Trochut" ;
+    height: 115px;
+    color: white;
+    background-color: rgb(15, 15, 45);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    list-style-type: none; 
+} 
